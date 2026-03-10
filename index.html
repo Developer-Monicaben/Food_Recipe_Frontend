@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <h2>Recipe Management System</h2>
+
+    <div class="main">
+        <div class="form">
+
+         <label>Recipe Name</label>
+         <input type="text" id="name" placeholder="Enter the recipe name" required>
+         <label>Type of Recipe</label>
+         <input type="text" id="type" placeholder="Type of recipe" required>
+         <label>Time</label>
+         <input type="time" id="time" required>
+         <label>Level</label>
+         <input type="text" id="level" required>
+         <label>Instructions</label>
+         <textarea id="ins"></textarea>
+         <button type="button" onclick="Validation()">Add Recipe</button>
+        </div>
+
+        <div class="view">
+        
+            <table>
+                <thead>
+                    <tr>
+                        <th>S.No</th>
+                        <th>Recipe Name</th>
+                        <th>Type of Recipe</th>
+                        <th>Time</th>
+                        <th>Level</th>
+                        <th>Instructions</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="Values">
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
